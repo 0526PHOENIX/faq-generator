@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "output_language": "en",
+  "pdf": true,
+  "validate": false,
+  "keep_records": false,
+  "source": "assets/source file.pdf",
+  "sample": "assets/sample file.pdf"
+}

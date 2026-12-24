@@ -1,0 +1,23 @@
+# Python runtime environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local cases, caches and operational records
+/workspace/
+
+# Generated FAQ deliverables in the project root
+/FAQ*.docx
+/FAQ*.pdf
+
+# Local Skill installations; publish skills/faq-generator/ instead
+/.agents/skills/faq-generator/
+/.claude/skills/faq-generator/
+/.claude/settings.local.json
+
+# Operating system and Office temporary files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+~$*
